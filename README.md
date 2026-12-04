@@ -3,7 +3,7 @@ PAPER TITLE: Behavioral and neural correlates of magnetic sensing in poison frog
 ABSTRACT: Diverse animals sense Earth’s magnetic field and exploit it as a cue during orientation and navigation, but the neural mechanisms underlying the detection and processing of magnetic cues remain poorly understood. Poison frogs perform complex navigational tasks related to territoriality and parental care and use multiple sensory cues to guide themselves through their environment. To explore whether the green-and-black poison frog (*Dendrobates auratus*) can orient using Earth’s magnetic field, we conducted behavioral experiments with frogs inside a magnetic coil system that allowed for manipulation of the ambient magnetic field. Under these conditions, frogs exhibited spontaneous magnetic alignment, in which they oriented approximately toward magnetic northwest or southeast in the absence of other sensory cues. Using immunohistochemistry for phosphorylated ribosomes (pS6) as a neural marker, we next investigated brain regions involved in the processing of magnetic cues. Relative to controls, frogs exposed to a slowly changing magnetic field displayed altered neural activity in two brain areas, the lateral pallium and habenula. These findings demonstrate that poison frogs can orient to Earth’s magnetic field, an ability that may facilitate navigation in their rainforest environment. In addition, poison frogs represent a promising new model system for investigating the neural mechanisms underlying magnetoreception.
 
 PUBLICATION INFORMATION: 
-	Mackiewicz, A.G., Trocinski, A.K., Lohmann, C.M.F., Lohmann, K.J., Burmeister, S.S. (2026). Behavioral and neural correlates of magnetic sensing in poison frogs. *Proc. R. Soc. B*.
+	Mackiewicz, A.G., Trocinski, A.K., Lohmann, C.M.F., Lohmann, K.J., Burmeister, S.S. 2026 Behavioral and neural correlates of magnetic sensing in poison frogs. *Proc R Soc B*. (doi: 10.1098/rspb.2026.2016)
 
 GENERAL INFORMATION
 
@@ -24,7 +24,7 @@ GENERAL INFORMATION
    
 6. License information: CC-BY 4.0
 
-7. DOI for data and code repository: 10.1098/rspb.2026.2016
+7. DOI for data and code repository: 10.5281/zenodo.24325311
 
 
 DATA & FILE OVERVIEW
