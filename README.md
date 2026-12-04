@@ -24,7 +24,7 @@ GENERAL INFORMATION
    
 6. License information: CC-BY 4.0
 
-7. DOI for data and code repository: 10.5281/zenodo.24325311
+7. DOI for data and code repository: 10.5281/zenodo.24325310
 
 
 DATA & FILE OVERVIEW
