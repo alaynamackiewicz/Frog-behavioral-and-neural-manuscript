@@ -20,7 +20,7 @@ GENERAL INFORMATION
 
 4. Geographic location of data collection: Chapel Hill, North Carolina  
 
-5. Information about funding sources that supported the collection of the data: Funding was provided by XXX
+5. Information about funding sources that supported the collection of the data: Funding was provided by the Core Facility Advocacy Committee and Office of Research Technologies (University of North Carolina at Chapel Hill School of Medicine) and by the Air Force Office of Scientific Research (FA9550-20-1-0399). 
    
 6. License information: CC-BY 4.0
 
