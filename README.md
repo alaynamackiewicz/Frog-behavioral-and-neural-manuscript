@@ -2,7 +2,8 @@ PAPER TITLE: Behavioral and neural correlates of magnetic sensing in poison frog
 
 ABSTRACT: Diverse animals sense Earth’s magnetic field and exploit it as a cue during orientation and navigation, but the neural mechanisms underlying the detection and processing of magnetic cues remain poorly understood. Poison frogs perform complex navigational tasks related to territoriality and parental care and use multiple sensory cues to guide themselves through their environment. To explore whether the green-and-black poison frog (*Dendrobates auratus*) can orient using Earth’s magnetic field, we conducted behavioral experiments with frogs inside a magnetic coil system that allowed for manipulation of the ambient magnetic field. Under these conditions, frogs exhibited spontaneous magnetic alignment, in which they oriented approximately toward magnetic northwest or southeast in the absence of other sensory cues. Using immunohistochemistry for phosphorylated ribosomes (pS6) as a neural marker, we next investigated brain regions involved in the processing of magnetic cues. Relative to controls, frogs exposed to a slowly changing magnetic field displayed altered neural activity in two brain areas, the lateral pallium and habenula. These findings demonstrate that poison frogs can orient to Earth’s magnetic field, an ability that may facilitate navigation in their rainforest environment. In addition, poison frogs represent a promising new model system for investigating the neural mechanisms underlying magnetoreception.
 
-PUBLICATION INFORMATION: <insert citation>
+PUBLICATION INFORMATION: 
+	Mackiewicz, A.G., Trocinski, A.K., Lohmann, C.M.F., Lohmann, K.J., Burmeister, S.S. (2026). Behavioral and neural correlates of magnetic sensing in poison frogs. *Proc. R. Soc. B*.
 
 GENERAL INFORMATION
 
@@ -11,13 +12,13 @@ GENERAL INFORMATION
    2026_09_23 Obs Avg w Area.csv
 
 2. Author Information
-		Name: XXX
-		Institution: Department of Biology, XXX
-		Email: XXX 
+		Name: Alayna G. Mackiewicz
+		Institution: Department of Biology, University of North Carolina at Chapel Hill
+		Email: alaynamackiewicz@gmail.com 
 
 3. Date of data collection: 2023-2024
 
-4. Geographic location of data collection: XXX  
+4. Geographic location of data collection: Chapel Hill, North Carolina  
 
 5. Information about funding sources that supported the collection of the data: Funding was provided by XXX
    
